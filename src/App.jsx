@@ -1,0 +1,22 @@
+import { useState } from "react";
+import Nav from "./components/Nav";
+import Search from "./components/Search";
+import FoodList from "./components/FoodList";
+import "./App.css";
+import Container from "./components/Container";
+
+function App() {
+  const [foodData, setFoodData] = useState([]);
+  return (
+    <div>
+      <Nav />
+      <Search foodData={foodData} setFoodData={setFoodData} />
+      <Container>
+        <FoodList foodData={foodData} />
+      </Container>
+      
+    </div>
+  );
+}
+
+export default App;
